@@ -1,0 +1,4 @@
+outputs/
+*.pyc
+__pycache__/
+sample_prices.csv
